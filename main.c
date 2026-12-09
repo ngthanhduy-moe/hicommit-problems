@@ -2,7 +2,7 @@
 
 int main() {
 int Kwh, dongia1, dongia2, dongia3, dongia4, dongia5, dongia6, tongtien;
-  scantf ("%d",&Kwh);
+  scanf("%d",&Kwh);
 
   dongia1 = 1678;
   dongia2 = 1734;
