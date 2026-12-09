@@ -4,14 +4,14 @@ int main() {
   float w,h,bmi;
   scanf ("%f %f",&w,&h);
   bmi = w * 10000 / (h*h);
-  if(bmi <18.5){
-    printf("UNDERWEIGHT\n");
+  if(bmi < 18.5){
+    printf("UNDERWEIGHT");
   }else if(bmi >= 18.5 && bmi < 25){
-    printf("NORMAL \n");
+    printf("NORMAL");
   }else if(bmi >= 25 && bmi < 30){
-    printf("OVERWEIGHT \n");
+    printf("OVERWEIGHT ");
   }else{
-    printf("OBESE\n");
+    printf("OBESE");
   }
   return 0;
 }
