@@ -1,11 +1,10 @@
-// HICOMMIT TEMPLATE FOR C
 #include <stdio.h>
 
 int main() {
-    
-    /*
-        Your code goes here. Happy coding!
-    */
-
-    return 0;
+  int abs;
+  float gpa, min;
+  if(abs > 3){
+    printf("FAIL_ATTENDANCE");
+  }
+  return 0;
 }
