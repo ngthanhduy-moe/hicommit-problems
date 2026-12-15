@@ -6,7 +6,7 @@ int main() {
   if(abs > 3){
     printf("FAIL_ATTENDANCE");
   }else if(min < 4.0){
-    prinft("FAIL_SUBJECT");
+    printf("FAIL_SUBJECT");
   }
   return 0;
 }
